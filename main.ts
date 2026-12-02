@@ -4,7 +4,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const EXCUSE = "Sorry, heating is a premium feature; your plan only includes the light, the hum and the spinning.";
+const EXCUSE =
+  "Sorry, heating the food is a premium feature; your free tier only includes the light, the hum and a scalding-hot bowl.";
 
 const MAX_CHARS = 280;
 
